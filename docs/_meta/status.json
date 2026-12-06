@@ -1,0 +1,17 @@
+{
+  "reviewedOn": "2026-12-06",
+  "timeZone": "Asia/Hong_Kong",
+  "facts": [
+    {
+      "subject": "Release identity",
+      "value": "Configured release 1.0.0 (1000000)."
+    },
+    {
+      "subject": "Baseline",
+      "value": "The public profile is preserved from 7af1c34."
+    }
+  ],
+  "nextSteps": [
+    "Review the local governance branch before publication."
+  ]
+}

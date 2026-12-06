@@ -1,0 +1,11 @@
+name: Verify repository
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/version_code.py --check
+      - run: python3 tools/docs/manage.py check
