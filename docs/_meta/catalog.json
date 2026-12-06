@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "09c9debbaca23fdca64b4151fbf86a108620ca8d7302fc360b29568b5ecd404c",
+  "fingerprint": "6493f77accf632615c581a9b3727d114f4a275ccc12167c4d1051eaabde907b2",
   "files": [
     {
       "version": "current-source",
@@ -209,8 +209,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "tools/version_code.py",
-      "sha256": "21ba1a3009a7a9f4b9d5e8a32c0c95ac47f6436bbf181aded978f4321482f53e",
-      "bytes": 5760
+      "sha256": "59f3ed436b2bf9da39ca456f92ca498ddfe7fdf08a3cdbb4b91e1184ab211cd3",
+      "bytes": 6383
     }
   ],
   "generated": [
