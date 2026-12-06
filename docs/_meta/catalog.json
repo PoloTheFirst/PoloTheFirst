@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "e87fc902980dd793eedf51948f48dfdddc7da9086e14d89c0824db4a05142518",
+  "fingerprint": "a9febfd1b63a451efdc3c5d8c75567ae8358edfe0448bbac35b35bb1b6a2c2c6",
   "files": [
     {
       "version": "current-source",
@@ -31,6 +31,16 @@
       "path": "README.md",
       "sha256": "3a0e9efd47acfc32a6ce01244402582d995d351cfb14928ea881952c94f94ca2",
       "bytes": 5038
+    },
+    {
+      "version": "current-source",
+      "category": "governance",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "docs/ATELIER_STATUS.md",
+      "sha256": "9be02597422faa7578827fa0408d1c547d4c2914e189fe8d455d9ebc652d1e91",
+      "bytes": 118
     },
     {
       "version": "current-source",
