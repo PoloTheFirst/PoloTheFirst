@@ -1,0 +1,38 @@
+schema_version: 1
+project:
+  id: "polothefirst"
+  name: "PoloTheFirst"
+  lifecycle: active
+  github: "PoloTheFirst/PoloTheFirst"
+blueprint:
+  archetype: "web-and-static-sites"
+  tier: "quick-prototype"
+  skills: []
+docs:
+  index: README.md
+  include:
+    - "README.md"
+    - "CHANGELOG.md"
+    - ":(glob)docs/*.md"
+    - ":(glob)docs/maintainers/**/*.md"
+    - ":(glob)docs/**/*.md"
+  exclude: []
+drift_rules:
+  - id: core-implementation
+    code:
+      - ".github/workflows/main.yml"
+    docs:
+      - "README.md"
+      - "docs/maintainers/WORKFLOW.md"
+    max_commits: 10
+    max_days: 30
+versions:
+  - id: version-name
+    kind: semver
+    file: version.txt
+  - id: version-code
+    kind: bcm_version_code
+    file: version.txt
+    transform: bcm_version_code
+couplings: []
+links: []
