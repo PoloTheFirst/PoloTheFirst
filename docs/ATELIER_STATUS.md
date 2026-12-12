@@ -1,1 +1,1 @@
-Profile repository v1.0.0 (1000000) publishes BCM release identity; docs catalog refreshed after the framework merge.
+Local v1.0.1 (1000100) candidate passed project checks, full lint, governance and secret scanning. Publication awaits approval.

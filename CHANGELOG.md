@@ -1,35 +1,38 @@
-## v1.0.0 (2026-12-06)
+## v1.0.1 (2026-12-12)
 
-# Version the profile repository
+# Check release records for PoloTheFirst
 
-The profile repository now records a release identity and documents its maintenance checks. The public profile, banner and contribution-graph workflow retain their existing content.
+The profile now has a CI test for its release identity and a SHA-256 pin for the maintenance brief.
 
 ### Added
 
-- Added a version source, release registry, documentation checks and a separate verification workflow.
+- Added CI checks with Ruff, mypy and Taplo.
+- Added regression tests for version codes, the active release and SHA-256 prompt verification.
 
 ### Changed
 
-- None.
+- Added a locked set of checks for the profile’s release records and documentation.
+- Applied the shared project blueprint and updated the agent instructions for the lint and governance checks.
 
 ### Fixed
 
-- None.
+- Made missing prompt records and inconsistent release identifiers fail the local release checks.
 
 ### Removed
 
-- None.
+- Archived the previous changelog at `docs/history/profile/v1.0.0/release/reports/previous-changelog.txt`.
 
 ### Tests
 
-- Two governance checks passed, zero failed or skipped: version identity and documentation consistency. The profile has no application test suite.
+- Check Python with `ruff check`, `ruff format --check` and mypy. Validate TOML with `taplo fmt --check`.
+- Run `python3 -m unittest discover -s tools -p test_release.py -v` and `python3 tools/docs/manage.py check`.
 
 ### Verified
 
-- The public profile README and banner match their original Git blobs.
+- The archived notes preserve the previous changelog bytes. The release registry pairs 1.0.1 with 1000100.
 
 ### Known limitations
 
-- This local change has not run on GitHub Actions.
+- Local checks cover the checkout. Published tags, release notes and remote CI require separate verification.
 
-**Version code/name: 1000000 / 1.0.0.**
+**Version code/name: 1000100 / 1.0.1.**

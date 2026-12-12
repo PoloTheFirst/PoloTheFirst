@@ -1,6 +1,17 @@
 {
   "schemaVersion": 1,
   "pinnedRootMarkdown": [],
-  "originals": [],
+  "originals": [
+    {
+      "path": "docs/history/profile/v1.0.0/release/reports/previous-changelog.txt",
+      "originalPath": "docs/history/profile/v1.0.0/release/reports/previous-changelog.txt",
+      "version": "1.0.0",
+      "category": "release",
+      "kind": "record",
+      "frozen": true,
+      "sha256": "79730e57b2c7fe09946809a37f82cb982e3e783a263d590890548f1cf907ece7",
+      "note": "Archived release notes."
+    }
+  ],
   "moves": []
 }

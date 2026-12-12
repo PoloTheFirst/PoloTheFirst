@@ -18,9 +18,29 @@
         "release": "release",
         "publication": "publication"
       },
+      "authorable": false,
+      "evidence": "Configured release identity."
+    },
+    {
+      "id": "1.0.1",
+      "versionName": "1.0.1",
+      "versionCode": 1000100,
+      "root": "docs/history/profile/v1.0.1",
+      "documentKey": "profile-1.0.1-code1000100",
+      "documentTrack": "profile",
+      "documentCategories": {
+        "development": "development",
+        "authentication": "authentication",
+        "documentation": "documentation",
+        "policies": "policies",
+        "qa": "qa",
+        "bugfix": "bugfix",
+        "release": "release",
+        "publication": "publication"
+      },
       "authorable": true,
       "evidence": "Configured release identity."
     }
   ],
-  "current": "1.0.0"
+  "current": "1.0.1"
 }

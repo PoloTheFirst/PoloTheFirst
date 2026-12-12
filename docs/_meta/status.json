@@ -1,10 +1,10 @@
 {
-  "reviewedOn": "2026-12-06",
+  "reviewedOn": "2026-12-12",
   "timeZone": "Asia/Hong_Kong",
   "facts": [
     {
       "subject": "Release identity",
-      "value": "Configured release 1.0.0 (1000000)."
+      "value": "1.0.1 / 1000100. Local release checks cover version metadata and prompt provenance."
     },
     {
       "subject": "Baseline",
