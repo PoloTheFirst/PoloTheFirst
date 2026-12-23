@@ -1,0 +1,42 @@
+{
+  "project": "PoloTheFirst",
+  "tag": "v1.0.1",
+  "title": "v1.0.1",
+  "repository": "https://github.com/PoloTheFirst/PoloTheFirst",
+  "commit": "42a8282015567b4110c9ae556693e9f8c5408d66",
+  "downloads": [],
+  "summary": "This snapshot records the profile and its release history. The journal and the project directory live on Polo’s Atelier.",
+  "steps": [
+    "Visit [Polo’s Atelier](https://blog.p2nd.online/) for my writing.",
+    "Open Projects to find a public repository.",
+    "Follow the release link in that project for its downloads."
+  ],
+  "recovery": "For an older project link, check the current public directory.",
+  "guides": [
+    [
+      "Polo’s Atelier",
+      "Read the journal",
+      "https://blog.p2nd.online/"
+    ],
+    [
+      "What I build",
+      "Project directory",
+      "https://blog.p2nd.online/projects/"
+    ],
+    [
+      "Explore public work",
+      "Repositories",
+      "https://github.com/PoloTheFirst?tab=repositories"
+    ],
+    [
+      "Find the published files",
+      "Release guide",
+      "STATUS.md"
+    ],
+    [
+      "Review the working version",
+      "Changelog",
+      "../CHANGELOG.md"
+    ]
+  ]
+}

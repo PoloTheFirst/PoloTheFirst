@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "cead2f378dd94b3b1f2222b214e7ebff3dba72e20b0e1a904416d1c8d8458470",
+  "fingerprint": "e822285f15af13fb9e2b74bb5963b97ab8363a159cc0727a67cf88d2c0f66e25",
   "files": [
     {
       "version": "current-source",
@@ -79,8 +79,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "README.md",
-      "sha256": "3a0e9efd47acfc32a6ce01244402582d995d351cfb14928ea881952c94f94ca2",
-      "bytes": 5038
+      "sha256": "83b618e0ce4f84ed5ef237e74eddb8350e6a7b2554aafcbefb10987da558e4a5",
+      "bytes": 2659
     },
     {
       "version": "current-source",
@@ -101,6 +101,16 @@
       "path": "docs/_meta/inventory.json",
       "sha256": "c44687d876ee81f2f516ba984aa80583a4e1df626cf3a1ccb83588e2887c3f88",
       "bytes": 503
+    },
+    {
+      "version": "current-source",
+      "category": "governance",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "docs/_meta/reader.json",
+      "sha256": "8df70c21112d82a5f3eca6776b8581b70655383c6e50175902e922bc13a26680",
+      "bytes": 1161
     },
     {
       "version": "current-source",
@@ -330,8 +340,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "tools/docs/manage.py",
-      "sha256": "190e12f1ae3f26c705b4d0ddcb6e73adb2941befed46d6fad1185a94a000ddd4",
-      "bytes": 12201
+      "sha256": "52953b811d033816d379e907c71108905ff0355aed392443d3ec89e87ba258a2",
+      "bytes": 12262
     },
     {
       "version": "current-source",
@@ -342,6 +352,26 @@
       "path": "tools/docs/new-document.py",
       "sha256": "9f6294ab0bb3aed6a077513a877ef7ea56b62229e5fd8c03364aa140513b0536",
       "bytes": 4003
+    },
+    {
+      "version": "current-source",
+      "category": "governance",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "tools/docs/reader.py",
+      "sha256": "efa45a4996dbee4bb30b2c9349a6941cf52e7f24cfdc0a3bb8bcdbe8a3f720c5",
+      "bytes": 6311
+    },
+    {
+      "version": "current-source",
+      "category": "governance",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "tools/docs/release_title.py",
+      "sha256": "ce382b79d44f9b6d4b024644e631fe5b5ae40233e3f0df8508fc2d1cf7f59ba6",
+      "bytes": 2012
     },
     {
       "version": "current-source",
