@@ -1,38 +1,38 @@
-## v1.0.2-dev.1 (2026-12-24)
+## v1.0.2 (2026-12-24)
 
-# Keep installation links on the stable release
+# Find the journal and project directory from the profile
 
-The guide identifies the published files separately from the unreleased 1.0.2-dev.1 source.
+The profile pairs each project link with a short description and keeps the contribution graph available in both themes.
 
-Development notes
------------------
+Release details
+---------------
 
 ### Added
 
-- A byte-for-byte copy of the v1.0.1 changelog is available under the release archive.
+- Follow the journal and Projects links from the profile.
 
 ### Changed
 
-- The version badge follows the working source. The download link stays on v1.0.1.
+- The profile now links to its version map and source history.
 
 ### Fixed
 
-- The version registry and source now agree on the next patch and its build code.
+- The release guide and current source now point to the same version.
 
 ### Removed
 
-- No supported workflows or release files were removed.
+- No user data or supported commands were removed.
 
 ### Tests
 
-- Check the generated catalog, exact release title and version boundaries.
+- Check profile links, image files and generated documentation.
 
 ### Verified
 
-- GitHub still lists v1.0.1 as Latest. The archived notes match the tagged source.
+- The version registry, source manifests and build code identify v1.0.2.
 
 ### Known limitations
 
-- The working build is unreleased. Refer to the stable release for supported downloads.
+- The tagged files capture this revision. External links and services can change independently.
 
-**Version code/name: 1000101 / 1.0.2-dev.1.**
+**Version code/name: 1000200 / 1.0.2.**

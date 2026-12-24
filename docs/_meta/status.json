@@ -3,8 +3,8 @@
   "timeZone": "Asia/Hong_Kong",
   "facts": [
     {
-      "subject": "Unreleased 1.0.2-dev.1",
-      "value": "Build 1000101 tracks development. See the [v1.0.1 archive](history/v1.0.1/CHANGELOG.md) for the published notes."
+      "subject": "Release source",
+      "value": "v1.0.2 · Build 1000200. The profile pairs each project link with a short description and keeps the contribution graph available in both themes."
     },
     {
       "subject": "Release identity",
@@ -16,6 +16,7 @@
     }
   ],
   "nextSteps": [
-    "Verify the current target before selecting a release."
+    "Check profile links, image files and generated documentation.",
+    "Check the release title, tagged source, notes and download list against GitHub."
   ]
 }

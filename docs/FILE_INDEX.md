@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../README.md">Home</a> · <a href="README.md">Guides</a> · <a href="STATUS.md">Release guide</a> · <a href="VERSIONS.md">Versions</a></p>
 
-[GitHub Latest · v1.0.1](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.1) · [Source 1.0.2-dev.1](../README.md)
+[GitHub Latest · v1.0.2](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Source 1.0.2](../README.md)
 
 Find a document by path. The [catalog](_meta/catalog.json) records its exact size and SHA-256.
 
@@ -42,6 +42,8 @@ Find a document by path. The [catalog](_meta/catalog.json) records its exact siz
 | [docs/prompts/v1.0.1/INDEX.md](prompts/v1.0.1/INDEX.md) | current-source | reference | guide |
 | [docs/prompts/v1.0.2-dev.1/01-development-checkpoint.md](prompts/v1.0.2-dev.1/01-development-checkpoint.md) | current-source | reference | guide |
 | [docs/prompts/v1.0.2-dev.1/INDEX.md](prompts/v1.0.2-dev.1/INDEX.md) | current-source | reference | guide |
+| [docs/prompts/v1.0.2/01-release.md](prompts/v1.0.2/01-release.md) | current-source | reference | guide |
+| [docs/prompts/v1.0.2/INDEX.md](prompts/v1.0.2/INDEX.md) | current-source | reference | guide |
 | [tools/docs/COPYING](../tools/docs/COPYING) | current-source | governance | guide |
 | [tools/docs/check_layout.py](../tools/docs/check_layout.py) | current-source | governance | guide |
 | [tools/docs/documentation.py](../tools/docs/documentation.py) | current-source | governance | guide |

@@ -1,11 +1,11 @@
 {
   "project": "PoloTheFirst",
-  "tag": "v1.0.1",
-  "title": "v1.0.1",
+  "tag": "v1.0.2",
+  "title": "v1.0.2",
   "repository": "https://github.com/PoloTheFirst/PoloTheFirst",
-  "commit": "42a8282015567b4110c9ae556693e9f8c5408d66",
+  "commit": "v1.0.2",
   "downloads": [],
-  "summary": "This snapshot records the profile and its release history. The journal and the project directory live on Polo’s Atelier.",
+  "summary": "The profile pairs each project link with a short description and keeps the contribution graph available in both themes.",
   "steps": [
     "Visit [Polo’s Atelier](https://blog.p2nd.online/) for my writing.",
     "Open Projects to find a public repository.",
