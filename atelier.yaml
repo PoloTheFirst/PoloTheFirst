@@ -10,7 +10,7 @@ maintenance:
   cadence: on-demand
   purpose: general
   release_track: stable
-  docs_synced_version: "1.0.2"
+  docs_synced_version: "1.0.3-dev.1"
   standards:
     backend: none
     icon: docs/ui/polothefirst.svg

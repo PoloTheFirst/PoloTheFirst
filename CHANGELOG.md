@@ -1,38 +1,38 @@
-## v1.0.2 (2026-12-24)
+## v1.0.3-dev.1 (2026-12-24)
 
-# Find the journal and project directory from the profile
+# Trace the profile updates
 
-The profile pairs each project link with a short description and keeps the contribution graph available in both themes.
+Unreleased development build. The profile archive now records the version, build and date of each request.
 
 Release details
 ---------------
 
 ### Added
 
-- Follow the journal and Projects links from the profile.
+- [Original v1.0.2 release notes](docs/history/v1.0.2/CHANGELOG.md) are available in the history directory.
 
 ### Changed
 
-- The profile now links to its version map and source history.
+- The archive indexes show versions and build codes together.
 
 ### Fixed
 
-- The release guide and current source now point to the same version.
+- The profile archive now records the version, build and date of each request.
 
 ### Removed
 
-- No user data or supported commands were removed.
+- No application features were removed.
 
 ### Tests
 
-- Check profile links, image files and generated documentation.
+- Check archive membership, status, build codes and the original file digests.
 
 ### Verified
 
-- The version registry, source manifests and build code identify v1.0.2.
+- The v1.0.2 changelog matches the tagged file byte for byte.
 
 ### Known limitations
 
-- The tagged files capture this revision. External links and services can change independently.
+- This source is unreleased. The installation guide still covers v1.0.2.
 
-**Version code/name: 1000200 / 1.0.2.**
+**Version code/name: 1000201 / 1.0.3-dev.1.**

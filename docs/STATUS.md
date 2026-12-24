@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../README.md">Home</a> · <a href="README.md">Guides</a> · <a href="VERSIONS.md">Versions</a> · <a href="FILE_INDEX.md">Files</a></p>
 
-[GitHub Latest · v1.0.2](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Source 1.0.2](../README.md)
+[GitHub Latest · v1.0.2](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Source 1.0.3-dev.1](../README.md)
 
 ## v1.0.2
 
@@ -18,7 +18,9 @@ The profile pairs each project link with a short description and keeps the contr
 
 For an older project link, check the current public directory.
 
-Source **1.0.2** · Build **1000200**
+Source **1.0.3-dev.1** · Build **1000201**
+
+Unreleased source changes are tracked separately from GitHub Latest. Use the tagged files above to reproduce v1.0.2.
 
 This release has no attached packages. Use the tagged files for a source checkout.
 
@@ -30,6 +32,10 @@ This release has no attached packages. Use the tagged files for a source checkou
 <summary>Earlier reviews, test scope and outstanding work</summary>
 
 Reviewed 2026-12-24 (Asia/Hong_Kong).
+
+### Unreleased 1.0.3-dev.1
+
+Build 1000201. The profile archive now records the version, build and date of each request. [Published v1.0.2](history/v1.0.2/CHANGELOG.md).
 
 ### Release source
 

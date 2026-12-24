@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "2c43a36c95fac8b117e9af4b3c656d515023747385d6b37665fe1bb5bfb0d1fc",
+  "fingerprint": "da6385493fa15fcd1d69f294c39423583b2124f91caaedf1118fa34c5d3a36d6",
   "files": [
     {
       "version": "current-source",
@@ -69,8 +69,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "CHANGELOG.md",
-      "sha256": "c337bfa3c5c330557e457c7b3eacc6a15c4500f1eaffb0673c3f7781b81719eb",
-      "bytes": 855
+      "sha256": "5572e1b4b65e14e272c12471af509ce287df4119abf6355d1e13f8c46e532d70",
+      "bytes": 852
     },
     {
       "version": "current-source",
@@ -79,8 +79,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "README.md",
-      "sha256": "d5bed25cb9c5cc14f7ffdc618107923481f64fb587cbaf40ec745e417a6721f4",
-      "bytes": 2658
+      "sha256": "d5a7f3536657fb5456955e8db820f38f4a7bd1c3f276c2d74f3669a623a53c80",
+      "bytes": 2691
     },
     {
       "version": "current-source",
@@ -99,8 +99,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/_meta/inventory.json",
-      "sha256": "f6233b332c8e23a4e53d1df61460f8da84aac2788c103a57cecdbca0bdb2fe68",
-      "bytes": 918
+      "sha256": "79d40f9629cd736ffba1094fe0a812e8fa8bf827c7bba560693b7bf7b22ddd03",
+      "bytes": 1275
     },
     {
       "version": "current-source",
@@ -119,8 +119,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/_meta/status.json",
-      "sha256": "3fcb6c7a236e85771653108a5289f1092b047913c2244c35e3829238736f3b4f",
-      "bytes": 725
+      "sha256": "9020b62493f69eb8286d796195435cc405252ff749868a28647975c16cc0efb8",
+      "bytes": 939
     },
     {
       "version": "current-source",
@@ -129,8 +129,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/_meta/versions.json",
-      "sha256": "8da0d529b875609ebfdd2d9eacf44aa2dcd39bea7778984fc76f5ab4564cb318",
-      "bytes": 2736
+      "sha256": "866205b9ddb37491c09b7d488a23e7b7beae1d7bd353aca9692ffef2750159b7",
+      "bytes": 3338
     },
     {
       "version": "1.0.0",
@@ -153,6 +153,17 @@
       "originalPath": "docs/history/v1.0.1/CHANGELOG.md",
       "sha256": "1dbd29b6baa18377948bc4655b69fdcdfccdcf3eb36f2fafbe8dc9d66fcb848e",
       "bytes": 1285
+    },
+    {
+      "version": "1.0.2",
+      "category": "release",
+      "kind": "report",
+      "frozen": true,
+      "note": "Original published changelog, preserved byte for byte.",
+      "path": "docs/history/v1.0.2/CHANGELOG.md",
+      "originalPath": "CHANGELOG.md",
+      "sha256": "c337bfa3c5c330557e457c7b3eacc6a15c4500f1eaffb0673c3f7781b81719eb",
+      "bytes": 855
     },
     {
       "version": "current-source",
@@ -291,8 +302,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/prompts/INDEX.md",
-      "sha256": "05f9485fafc4ca3a8d07b341b8a99891fea03713eebeacf0606a475ad7104941",
-      "bytes": 1182
+      "sha256": "956e3e8bb8b0623ac2b26c3bc2d21637410f5a977eb1fa73ee20e95a230a9419",
+      "bytes": 1622
     },
     {
       "version": "current-source",
@@ -361,8 +372,28 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/prompts/v1.0.2/INDEX.md",
-      "sha256": "94df7525f3e54e47a5e82300dfef624ab609ef805a486d6ad9f5fc63c7011aba",
-      "bytes": 224
+      "sha256": "3dde3c1db659171754c46d3b2909097bc5c470fc99919fc815ada548acf3c8d3",
+      "bytes": 321
+    },
+    {
+      "version": "current-source",
+      "category": "reference",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "docs/prompts/v1.0.3-dev.1/01-documentation-audit.md",
+      "sha256": "03ee7469618930ef86f9a8d64e985e7abd856e025daeaa200f71ef59d7f80e55",
+      "bytes": 47
+    },
+    {
+      "version": "current-source",
+      "category": "reference",
+      "kind": "guide",
+      "frozen": false,
+      "note": "Maintained documentation/tooling",
+      "path": "docs/prompts/v1.0.3-dev.1/INDEX.md",
+      "sha256": "243cfc730370fe42f51adee360000c5066a387e52721029a4c01dc9140393a88",
+      "bytes": 336
     },
     {
       "version": "current-source",

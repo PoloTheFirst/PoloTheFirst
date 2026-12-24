@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../README.md">Home</a> · <a href="STATUS.md">Release guide</a> · <a href="VERSIONS.md">Versions</a> · <a href="FILE_INDEX.md">Files</a></p>
 
-[GitHub Latest · v1.0.2](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Source 1.0.2](../README.md)
+[GitHub Latest · v1.0.2](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Source 1.0.3-dev.1](../README.md)
 
 ## Start here
 
@@ -68,6 +68,8 @@
 - [docs/prompts/v1.0.2-dev.1/INDEX.md](prompts/v1.0.2-dev.1/INDEX.md)
 - [docs/prompts/v1.0.2/01-release.md](prompts/v1.0.2/01-release.md)
 - [docs/prompts/v1.0.2/INDEX.md](prompts/v1.0.2/INDEX.md)
+- [docs/prompts/v1.0.3-dev.1/01-documentation-audit.md](prompts/v1.0.3-dev.1/01-documentation-audit.md)
+- [docs/prompts/v1.0.3-dev.1/INDEX.md](prompts/v1.0.3-dev.1/INDEX.md)
 
 </details>
 

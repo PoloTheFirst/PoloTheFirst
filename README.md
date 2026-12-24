@@ -5,12 +5,12 @@
 <p align="center"><strong>Hi, I’m Polo. I write about the tools I build and the things I learn.</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/source-1.0.2-80435c" alt="Version 1.0.2">
+  <img src="https://img.shields.io/badge/source-1.0.3--dev.1-80435c" alt="Source 1.0.3-dev.1">
   <img src="https://img.shields.io/badge/profile-GitHub-795244" alt="Profile GitHub">
   <img src="https://img.shields.io/badge/site-Polo%E2%80%99s_Atelier-826331" alt="Site Polo’s Atelier">
 </p>
 
-<p align="center"><a href="https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2"><strong>Latest v1.0.2</strong></a> · <a href="#about-me">About me</a> · <a href="docs/README.md">Guides</a></p>
+<p align="center">Unreleased source · <a href="https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2"><strong>Latest v1.0.2</strong></a> · <a href="#about-me">About me</a> · <a href="docs/README.md">Guides</a></p>
 
 <p align="center"><a href="assets/2_PC-A.png"><img src="assets/2_PC-A.png" width="960" alt="Polo’s profile banner"></a></p>
 
