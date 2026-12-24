@@ -1,38 +1,38 @@
-## v1.0.1 (2026-12-12)
+## v1.0.2-dev.1 (2026-12-24)
 
-# Check release records for PoloTheFirst
+# Keep installation links on the stable release
 
-The profile now has a CI test for its release identity and a SHA-256 pin for the maintenance brief.
+The guide identifies the published files separately from the unreleased 1.0.2-dev.1 source.
+
+Development notes
+-----------------
 
 ### Added
 
-- Added CI checks with Ruff, mypy and Taplo.
-- Added regression tests for version codes, the active release and SHA-256 prompt verification.
+- A byte-for-byte copy of the v1.0.1 changelog is available under the release archive.
 
 ### Changed
 
-- Added a locked set of checks for the profile’s release records and documentation.
-- Applied the shared project blueprint and updated the agent instructions for the lint and governance checks.
+- The version badge follows the working source. The download link stays on v1.0.1.
 
 ### Fixed
 
-- Made missing prompt records and inconsistent release identifiers fail the local release checks.
+- The version registry and source now agree on the next patch and its build code.
 
 ### Removed
 
-- Archived the previous changelog at `docs/history/profile/v1.0.0/release/reports/previous-changelog.txt`.
+- No supported workflows or release files were removed.
 
 ### Tests
 
-- Check Python with `ruff check`, `ruff format --check` and mypy. Validate TOML with `taplo fmt --check`.
-- Run `python3 -m unittest discover -s tools -p test_release.py -v` and `python3 tools/docs/manage.py check`.
+- Check the generated catalog, exact release title and version boundaries.
 
 ### Verified
 
-- The archived notes preserve the previous changelog bytes. The release registry pairs 1.0.1 with 1000100.
+- GitHub still lists v1.0.1 as Latest. The archived notes match the tagged source.
 
 ### Known limitations
 
-- Local checks cover the checkout. Published tags, release notes and remote CI require separate verification.
+- The working build is unreleased. Refer to the stable release for supported downloads.
 
-**Version code/name: 1000100 / 1.0.1.**
+**Version code/name: 1000101 / 1.0.2-dev.1.**

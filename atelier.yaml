@@ -1,9 +1,24 @@
-schema_version: 1
+schema_version: 2
 project:
   id: "polothefirst"
   name: "PoloTheFirst"
   lifecycle: active
   github: "PoloTheFirst/PoloTheFirst"
+  expected_branch: main
+maintenance:
+  profile: atelier-universe
+  cadence: on-demand
+  purpose: general
+  release_track: stable
+  docs_synced_version: "1.0.2-dev.1"
+  standards:
+    backend: none
+    icon: docs/ui/polothefirst.svg
+    design_system: none
+    agent_surface: harness
+    lint_profile: minimal
+  components:
+    - {id: profile, surface: content, version_rule: lockstep}
 blueprint:
   version: "1.11.0"
   archetype: "web-and-static-sites"

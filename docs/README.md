@@ -2,7 +2,7 @@
 
 <p align="center"><a href="../README.md">Home</a> · <a href="STATUS.md">Release guide</a> · <a href="VERSIONS.md">Versions</a> · <a href="FILE_INDEX.md">Files</a></p>
 
-[GitHub Latest · v1.0.1](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.1) · [Source 1.0.1](../README.md)
+[GitHub Latest · v1.0.1](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.1) · [Source 1.0.2-dev.1](../README.md)
 
 ## Start here
 
@@ -64,6 +64,8 @@
 - [docs/prompts/v1.0.1/01-governance-sync-prompt.md](prompts/v1.0.1/01-governance-sync-prompt.md)
 - [docs/prompts/v1.0.1/02-polyglot-governance-prompt.md](prompts/v1.0.1/02-polyglot-governance-prompt.md)
 - [docs/prompts/v1.0.1/INDEX.md](prompts/v1.0.1/INDEX.md)
+- [docs/prompts/v1.0.2-dev.1/01-development-checkpoint.md](prompts/v1.0.2-dev.1/01-development-checkpoint.md)
+- [docs/prompts/v1.0.2-dev.1/INDEX.md](prompts/v1.0.2-dev.1/INDEX.md)
 
 </details>
 
