@@ -1,1 +1,1 @@
-Local v1.0.1 (1000100) candidate passed project checks, full lint, governance and secret scanning. Publication awaits approval.
+PoloTheFirst · Source 1.0.2-dev.1 (unreleased) · GitHub Latest v1.0.1 · See docs/STATUS.md for checks and next steps.

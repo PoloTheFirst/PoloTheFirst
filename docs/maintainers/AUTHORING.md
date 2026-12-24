@@ -1,4 +1,8 @@
-# Authoring an archive record
+<p align="center"><img src="../ui/polothefirst.svg" width="44" height="44" alt="Polo’s quill signing a calling card"></p>
+
+<h1 align="center">Authoring an archive record</h1>
+
+<p align="center"><a href="../../README.md">PoloTheFirst</a> · <a href="../README.md">Guides</a> · <a href="README.md">Maintainers</a> · <a href="../STATUS.md">Release guide</a></p>
 
 Choose the authorable version in `docs/_meta/versions.json` and a category from its `documentCategories`. From the repository root in a POSIX shell, use the record creator. Replace the version, title and request with the actual task.
 

@@ -1,4 +1,8 @@
-# Document templates
+<p align="center"><img src="../ui/polothefirst.svg" width="44" height="44" alt="Polo’s quill signing a calling card"></p>
+
+<h1 align="center">Document templates</h1>
+
+<p align="center"><a href="../../README.md">PoloTheFirst</a> · <a href="../README.md">Guides</a> · <a href="README.md">Maintainers</a> · <a href="../STATUS.md">Release guide</a></p>
 
 Choose the record kind that fits its reader.
 
