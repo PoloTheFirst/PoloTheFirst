@@ -8,7 +8,7 @@
 
 The profile pairs each project link with a short description and keeps the contribution graph available in both themes.
 
-[Release notes and downloads](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Tagged files](https://github.com/PoloTheFirst/PoloTheFirst/tree/v1.0.2) · [History](https://github.com/PoloTheFirst/PoloTheFirst/commits/v1.0.2/)
+[Release notes and downloads](https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2) · [Tagged files](https://github.com/PoloTheFirst/PoloTheFirst/tree/v1.0.2) · [History](https://github.com/PoloTheFirst/PoloTheFirst/commits/60ade6831f2547793e21906cf9176799f14dee1b/)
 
 ## Getting started
 

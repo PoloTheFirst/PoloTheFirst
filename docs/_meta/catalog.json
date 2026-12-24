@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fingerprint": "da6385493fa15fcd1d69f294c39423583b2124f91caaedf1118fa34c5d3a36d6",
+  "fingerprint": "0f254975b3d8349170ebe05b10171cab8e3bc9ffd06464a59cfac31017c4b8bf",
   "files": [
     {
       "version": "current-source",
@@ -79,8 +79,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "README.md",
-      "sha256": "d5a7f3536657fb5456955e8db820f38f4a7bd1c3f276c2d74f3669a623a53c80",
-      "bytes": 2691
+      "sha256": "6ba42de9611d8db154461a53944c242a6bafb7070a7c912c231c0f6d891f4275",
+      "bytes": 3385
     },
     {
       "version": "current-source",
@@ -89,7 +89,7 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/ATELIER_STATUS.md",
-      "sha256": "0986d22b332cae9a99cebc392d56e2f9caff96b77ccf3ef0c289b890e8522e6f",
+      "sha256": "4fe51e8147f97165047011f898ad7bb95f8e7e7c9232b1f0f7f713d3fbe0ba3b",
       "bytes": 121
     },
     {
@@ -109,8 +109,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/_meta/reader.json",
-      "sha256": "71aa9ee254e06ec2a731d326fc63b9c1cd64de70b57bccb6361e73d029f89b9c",
-      "bytes": 1124
+      "sha256": "eb529e5212415e293ac7fb118f8c7938dd09a6198474d4803848f06e944ba963",
+      "bytes": 1158
     },
     {
       "version": "current-source",
@@ -192,8 +192,8 @@
       "frozen": false,
       "note": "Maintained documentation/tooling",
       "path": "docs/maintainers/README.md",
-      "sha256": "e3a5338ec91455951f14a1bb192c3ac6b08c5c9546c6d2cc2584277e17a2682a",
-      "bytes": 948
+      "sha256": "46ac1f6241b01d5ffcd305738d745db1ead0b801c62e148de52ab19b6b8180a8",
+      "bytes": 935
     },
     {
       "version": "current-source",

@@ -5,9 +5,9 @@
 <p align="center"><strong>Hi, I’m Polo. I write about the tools I build and the things I learn.</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/source-1.0.3--dev.1-80435c" alt="Source 1.0.3-dev.1">
-  <img src="https://img.shields.io/badge/profile-GitHub-795244" alt="Profile GitHub">
-  <img src="https://img.shields.io/badge/site-Polo%E2%80%99s_Atelier-826331" alt="Site Polo’s Atelier">
+  <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/version.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/version.svg"><img src="https://img.shields.io/badge/source-1.0.3--dev.1-563545?style=flat&amp;labelColor=80435c" alt="Source 1.0.3-dev.1"></picture></a>
+  <a href="#about-me"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/feature.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/feature.svg"><img src="https://img.shields.io/badge/GitHub_profile-fcdde6?style=flat&amp;labelColor=80435c" alt="GitHub profile"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/platform.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/platform.svg"><img src="https://img.shields.io/badge/Polo%E2%80%99s_Atelier-fff1dc?style=flat&amp;labelColor=80435c" alt="Polo’s Atelier"></picture></a>
 </p>
 
 <p align="center">Unreleased source · <a href="https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2"><strong>Latest v1.0.2</strong></a> · <a href="#about-me">About me</a> · <a href="docs/README.md">Guides</a></p>
@@ -61,7 +61,7 @@ I use this profile to share projects, notes and music. [Visit my Atelier](https:
 
 ## Documentation
 
-[Repositories](https://github.com/PoloTheFirst?tab=repositories) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md) · [Release notes](CHANGELOG.md)
+[Repositories](https://github.com/PoloTheFirst?tab=repositories) · [Documentation](docs/README.md) · [Release guide](docs/STATUS.md) · [Working notes](CHANGELOG.md)
 
 ## My tools
 
