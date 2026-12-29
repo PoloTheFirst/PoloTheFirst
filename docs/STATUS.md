@@ -31,9 +31,9 @@ This release has no attached packages. Use the tagged files for a source checkou
 <details>
 <summary>Earlier reviews, test scope and outstanding work</summary>
 
-Reviewed 2026-12-24 (Asia/Hong_Kong).
+Reviewed 2026-12-30 (Asia/Hong_Kong).
 
-### Unreleased 1.0.3-dev.1
+### Unreleased stable update, preview 1.0.3-dev.1
 
 Build 1000201. The profile archive now records the version, build and date of each request. [Published v1.0.2](history/v1.0.2/CHANGELOG.md).
 

@@ -10,7 +10,7 @@
   <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/platform.svg"><source media="(prefers-color-scheme: light)" srcset="docs/badges/platform.svg"><img src="https://img.shields.io/badge/Polo%E2%80%99s_Atelier-fff1dc?style=flat&amp;labelColor=80435c" alt="Polo’s Atelier"></picture></a>
 </p>
 
-<p align="center">Unreleased source · <a href="https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2"><strong>Latest v1.0.2</strong></a> · <a href="#about-me">About me</a> · <a href="docs/README.md">Guides</a></p>
+<p align="center">Preview of the next stable release (unreleased) · <a href="https://github.com/PoloTheFirst/PoloTheFirst/releases/tag/v1.0.2"><strong>Latest v1.0.2</strong></a> · <a href="#about-me">About me</a> · <a href="docs/README.md">Guides</a></p>
 
 <p align="center"><a href="assets/2_PC-A.png"><img src="assets/2_PC-A.png" width="960" alt="Polo’s profile banner"></a></p>
 
